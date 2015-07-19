@@ -1,4 +1,3 @@
-* [ ] Add WTF/Form key
 * [ ] Category Page
 * [ ] Tag Page
 * [ ] Admin section
